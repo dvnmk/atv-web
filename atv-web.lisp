@@ -165,6 +165,7 @@ body {
     align-items: center;
 }
 
+
 #clock {
     margin-bottom: 30px;
     font-size: 34px;
@@ -177,7 +178,7 @@ form {
     gap: 10px;
 }
 input[type=password] {
-    width: 300px;
+    width: 13ch;
     font-size: 32px;
     padding: 16px;
 
@@ -212,10 +213,10 @@ function updateClock() {
 
 
 const date = [
-    String(now.getMonth() + 1).padStart(2, '0'),
-    String(now.getDate()).padStart(2, '0'),
-    now.getFullYear()
-].join('-');
+        String(now.getDate()).padStart(2, '0'),
+        String(now.getMonth() + 1).padStart(2, '0'),
+        now.getFullYear()
+].join('.');
 
   const time = now.toLocaleTimeString('en-GB', {
         hour: '2-digit',
