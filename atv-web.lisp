@@ -295,7 +295,7 @@ button {
 
 .blank {
     visibility: hidden;
-    witdh: 50px;
+    width: 50px;
 }
 
 button:active {
