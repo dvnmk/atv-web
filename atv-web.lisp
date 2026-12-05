@@ -216,7 +216,7 @@ const date = [
         String(now.getDate()).padStart(2, '0'),
         String(now.getMonth() + 1).padStart(2, '0'),
         now.getFullYear()
-].join('/');
+].join('.');
 
   const time = now.toLocaleTimeString('en-GB', {
         hour: '2-digit',
@@ -241,11 +241,11 @@ setInterval(updateClock, 1000);
   "
 <style>
 button {
-    width: 50px;
-    height: 50px;
-    margin: 4px;
+    width: 36px;
+    height: 36px;
+    margin: 2px;
 
-    font-size: 20px;
+    font-size: 15px;
     font-weight: bold;
 
     border: 1px solid #666;
@@ -260,11 +260,11 @@ button {
 }
 
 .nav-btn {
-    width: 70px;
+    width: 50px;
 }
 
 .text-btn {
-    min-width: 70px;
+    min-width: 50px;
     padding: 0 12px;
 }
 
