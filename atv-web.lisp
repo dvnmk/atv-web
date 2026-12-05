@@ -87,7 +87,7 @@ function refreshStream() {
 <button class=\"nav-btn blank\" disabled>x</button>
 
 <button class=\"text-btn start-btn\" onclick=\"fetch('/atv/turn_on')\">STA</button> 
-<button class=\"text-btn stop-btn\" onclick=\"fetch('/atv/turn_off')\">STP</Button>
+<button class=\"text-btn stop-btn\" onclick=\"fetch('/atv/turn_off')\">STP</button>
 <button class=\"nav-btn\" onclick=\"fetch('/atv/power_state')
   .then(r => r.text())
   .then(t => document.getElementById('status').textContent = t);\">ATV</button>
@@ -444,7 +444,7 @@ button:active {
 (define-easy-handler (atv-stop-handler :uri "/atv/stop") ()
   (require-auth)
   (atv-ir "stop"))
-(define-easy-handler (atv-rwd-hadler :uri "/atv/rwd") ()
+(define-easy-handler (atv-rwd-handler :uri "/atv/rwd") ()
   (require-auth)
   (atv-ir "rwd"))
 (define-easy-handler (atv-fwd-handler :uri "/atv/fwd") ()
@@ -491,7 +491,7 @@ button:active {
    :error-output :string
    :ignore-error-status t))
 
-(hunchentoot:define-easy-handler (madiamtx-start-handler :uri "/mediamtx/start") ()
+(hunchentoot:define-easy-handler (mediamtx-start-handler :uri "/mediamtx/start") ()
   (or  (require-auth-api)
        (lenovo-systemctl "start" "mediamtx.service")
        "Mediamtx started"))
